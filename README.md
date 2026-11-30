@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1029-two-city-scheduling](https://github.com/ombuilds/NeetCode-250/tree/master/1029-two-city-scheduling) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ombuilds/NeetCode-250/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ombuilds/NeetCode-250/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1357-apply-discount-every-n-orders](https://github.com/ombuilds/NeetCode-250/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ombuilds/NeetCode-250/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1572-matrix-diagonal-sum](https://github.com/ombuilds/NeetCode-250/tree/master/1572-matrix-diagonal-sum) |
 | [1710-maximum-units-on-a-truck](https://github.com/ombuilds/NeetCode-250/tree/master/1710-maximum-units-on-a-truck) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/ombuilds/NeetCode-250/tree/master/0560-subarray-sum-equals-k) |
 | [0740-delete-and-earn](https://github.com/ombuilds/NeetCode-250/tree/master/0740-delete-and-earn) |
 | [0846-hand-of-straights](https://github.com/ombuilds/NeetCode-250/tree/master/0846-hand-of-straights) |
+| [1357-apply-discount-every-n-orders](https://github.com/ombuilds/NeetCode-250/tree/master/1357-apply-discount-every-n-orders) |
 ## Sorting
 |  |
 | ------- |
@@ -337,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1029-two-city-scheduling](https://github.com/ombuilds/NeetCode-250/tree/master/1029-two-city-scheduling) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/ombuilds/NeetCode-250/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
