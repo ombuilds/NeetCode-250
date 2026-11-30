@@ -298,10 +298,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/ombuilds/NeetCode-250/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ombuilds/NeetCode-250/tree/master/0547-number-of-provinces) |
+| [2076-process-restricted-friend-requests](https://github.com/ombuilds/NeetCode-250/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/ombuilds/NeetCode-250/tree/master/0547-number-of-provinces) |
+| [2076-process-restricted-friend-requests](https://github.com/ombuilds/NeetCode-250/tree/master/2076-process-restricted-friend-requests) |
 ## Minimax
 |  |
 | ------- |
