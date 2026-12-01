@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ombuilds/NeetCode-250/tree/master/0217-contains-duplicate) |
 | [0221-maximal-square](https://github.com/ombuilds/NeetCode-250/tree/master/0221-maximal-square) |
 | [0238-product-of-array-except-self](https://github.com/ombuilds/NeetCode-250/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ombuilds/NeetCode-250/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ombuilds/NeetCode-250/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ombuilds/NeetCode-250/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/ombuilds/NeetCode-250/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ombuilds/NeetCode-250/tree/master/0560-subarray-sum-equals-k) |
 | [0740-delete-and-earn](https://github.com/ombuilds/NeetCode-250/tree/master/0740-delete-and-earn) |
@@ -70,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/ombuilds/NeetCode-250/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/ombuilds/NeetCode-250/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/ombuilds/NeetCode-250/tree/master/0435-non-overlapping-intervals) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ombuilds/NeetCode-250/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -104,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0300-longest-increasing-subsequence) |
 | [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ombuilds/NeetCode-250/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -191,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/ombuilds/NeetCode-250/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ombuilds/NeetCode-250/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ombuilds/NeetCode-250/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/ombuilds/NeetCode-250/tree/master/0279-perfect-squares) |
 | [0509-fibonacci-number](https://github.com/ombuilds/NeetCode-250/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/ombuilds/NeetCode-250/tree/master/0877-stone-game) |
@@ -259,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/ombuilds/NeetCode-250/tree/master/0078-subsets) |
+| [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 ## Simulation
 |  |
 | ------- |
