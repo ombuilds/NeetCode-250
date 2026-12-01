@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0074-search-a-2d-matrix) |
 | [0300-longest-increasing-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0300-longest-increasing-subsequence) |
+| [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ombuilds/NeetCode-250/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Greedy
 |  |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/ombuilds/NeetCode-250/tree/master/0877-stone-game) |
 | [0976-largest-perimeter-triangle](https://github.com/ombuilds/NeetCode-250/tree/master/0976-largest-perimeter-triangle) |
 | [1137-n-th-tribonacci-number](https://github.com/ombuilds/NeetCode-250/tree/master/1137-n-th-tribonacci-number) |
+| [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ombuilds/NeetCode-250/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [3360-stone-removal-game](https://github.com/ombuilds/NeetCode-250/tree/master/3360-stone-removal-game) |
 ## Memoization
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ombuilds/NeetCode-250/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -345,4 +348,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/ombuilds/NeetCode-250/tree/master/1357-apply-discount-every-n-orders) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
