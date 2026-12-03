@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/ombuilds/NeetCode-250/tree/master/0007-reverse-integer) |
 | [0062-unique-paths](https://github.com/ombuilds/NeetCode-250/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ombuilds/NeetCode-250/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ombuilds/NeetCode-250/tree/master/0189-rotate-array) |
