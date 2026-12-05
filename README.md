@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ombuilds/NeetCode-250/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/ombuilds/NeetCode-250/tree/master/0134-gas-station) |
+| [0139-word-break](https://github.com/ombuilds/NeetCode-250/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/ombuilds/NeetCode-250/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/ombuilds/NeetCode-250/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/ombuilds/NeetCode-250/tree/master/0189-rotate-array) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0139-word-break](https://github.com/ombuilds/NeetCode-250/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/ombuilds/NeetCode-250/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/ombuilds/NeetCode-250/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ombuilds/NeetCode-250/tree/master/0217-contains-duplicate) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/ombuilds/NeetCode-250/tree/master/0072-edit-distance) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ombuilds/NeetCode-250/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0139-word-break](https://github.com/ombuilds/NeetCode-250/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/ombuilds/NeetCode-250/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/ombuilds/NeetCode-250/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0213-house-robber-ii) |
@@ -223,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/ombuilds/NeetCode-250/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/ombuilds/NeetCode-250/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/ombuilds/NeetCode-250/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/ombuilds/NeetCode-250/tree/master/1137-n-th-tribonacci-number) |
 ## String
@@ -230,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/ombuilds/NeetCode-250/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/ombuilds/NeetCode-250/tree/master/0072-edit-distance) |
+| [0139-word-break](https://github.com/ombuilds/NeetCode-250/tree/master/0139-word-break) |
 | [0344-reverse-string](https://github.com/ombuilds/NeetCode-250/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0392-is-subsequence) |
 | [0516-longest-palindromic-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0516-longest-palindromic-subsequence) |
@@ -408,4 +413,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ombuilds/NeetCode-250/tree/master/0042-trapping-rain-water) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/ombuilds/NeetCode-250/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/ombuilds/NeetCode-250/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
