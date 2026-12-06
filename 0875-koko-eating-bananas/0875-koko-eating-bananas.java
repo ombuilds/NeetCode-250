@@ -3,11 +3,11 @@ class Solution {
         int left=1;
         int right=maxEle(piles);
 
-        while(left<=right){
+        while(left<right){
             int mid=(right+left)/2;
             int totalHour=reqTime(piles,mid);
             if(totalHour<=h){
-                right=mid-1;
+                right=mid;
             }else{
                 left=mid+1;
             }
