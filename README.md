@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/ombuilds/NeetCode-250/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/ombuilds/NeetCode-250/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/ombuilds/NeetCode-250/tree/master/0046-permutations) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/ombuilds/NeetCode-250/tree/master/0036-valid-sudoku) |
 | [0139-word-break](https://github.com/ombuilds/NeetCode-250/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/ombuilds/NeetCode-250/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/ombuilds/NeetCode-250/tree/master/0169-majority-element) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/ombuilds/NeetCode-250/tree/master/0036-valid-sudoku) |
 | [0063-unique-paths-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ombuilds/NeetCode-250/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0074-search-a-2d-matrix) |
