@@ -1,45 +1,45 @@
 class Solution {
-    public int shipWithinDays(int[] weights, int days) {
-        int start=maxEle(weights);
-        int end=sum(weights);
-        
-        while(start<=end){
-            int mid=(start+end)/2;
-            int reqdays=daysReq(weights,mid);
-            if(reqdays<=days){
-                end=mid-1;
-            }else{
-                start=mid+1;
-            }
-        }
-        return start;
-    }
 
-    public int sum(int[] nums){
-        int res=0;
-        for(int num:nums){
-            res+=num;
-        }
-        return res;
-    }
-    public int maxEle(int[] nums){
-        int max=nums[0];
-        for(int num:nums){
-            max=Math.max(max, num);
-        }
-        return max;
-    }
+    public int findDays(int[] weights, int capacity){
+        int days = 1;
+        int load = 0;
 
-    public int daysReq(int[] weights, int cap){
-        int days=1,load=0;
-        for(int i=0;i<weights.length;i++){
-            if(load+weights[i]>cap){
+        for(int i = 0; i < weights.length; i++){
+            if(load + weights[i] > capacity){
                 days++;
-                load=weights[i];
-            }else{
-                load+=weights[i];
+                load = weights[i];
+            }
+            else{
+                load += weights[i];
             }
         }
         return days;
+    }
+    public int shipWithinDays(int[] weights, int days) {
+
+        int low = 0;
+        for(int i = 0; i < weights.length; i++){
+            low = Math.max(low, weights[i]);
+        }
+
+        int high = 0;
+        for(int j = 0; j < weights.length; j++){
+            high += weights[j];
+        }
+
+        while(low < high){
+
+            int mid = low + (high - low) / 2;
+            int noofDays = findDays(weights, mid);
+
+            if(noofDays > days){
+                low = mid + 1;
+            }
+            else{
+                high = mid;
+            }
+        }
+        return low;
+        
     }
 }
