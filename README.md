@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/ombuilds/NeetCode-250/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/ombuilds/NeetCode-250/tree/master/0605-can-place-flowers) |
+| [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
 | [0740-delete-and-earn](https://github.com/ombuilds/NeetCode-250/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/ombuilds/NeetCode-250/tree/master/0746-min-cost-climbing-stairs) |
 | [0846-hand-of-straights](https://github.com/ombuilds/NeetCode-250/tree/master/0846-hand-of-straights) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ombuilds/NeetCode-250/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/ombuilds/NeetCode-250/tree/master/0455-assign-cookies) |
+| [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
 | [0846-hand-of-straights](https://github.com/ombuilds/NeetCode-250/tree/master/0846-hand-of-straights) |
 | [0976-largest-perimeter-triangle](https://github.com/ombuilds/NeetCode-250/tree/master/0976-largest-perimeter-triangle) |
 | [1029-two-city-scheduling](https://github.com/ombuilds/NeetCode-250/tree/master/1029-two-city-scheduling) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/ombuilds/NeetCode-250/tree/master/0455-assign-cookies) |
 | [0647-palindromic-substrings](https://github.com/ombuilds/NeetCode-250/tree/master/0647-palindromic-substrings) |
+| [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ombuilds/NeetCode-250/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ombuilds/NeetCode-250/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -128,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0300-longest-increasing-subsequence) |
+| [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
 | [0875-koko-eating-bananas](https://github.com/ombuilds/NeetCode-250/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/ombuilds/NeetCode-250/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
@@ -258,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ombuilds/NeetCode-250/tree/master/3364-minimum-positive-sum-subarray) |
 ## Prefix Sum
 |  |
@@ -438,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/0215-kth-largest-element-in-an-array) |
+| [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
 ## Quickselect
 |  |
 | ------- |
