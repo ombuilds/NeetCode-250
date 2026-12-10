@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/ombuilds/NeetCode-250/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/ombuilds/NeetCode-250/tree/master/0064-minimum-path-sum) |
+| [0066-plus-one](https://github.com/ombuilds/NeetCode-250/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/ombuilds/NeetCode-250/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ombuilds/NeetCode-250/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/ombuilds/NeetCode-250/tree/master/0007-reverse-integer) |
 | [0062-unique-paths](https://github.com/ombuilds/NeetCode-250/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/ombuilds/NeetCode-250/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/ombuilds/NeetCode-250/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ombuilds/NeetCode-250/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
