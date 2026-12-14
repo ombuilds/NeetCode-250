@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/ombuilds/NeetCode-250/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ombuilds/NeetCode-250/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/ombuilds/NeetCode-250/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/ombuilds/NeetCode-250/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/ombuilds/NeetCode-250/tree/master/0322-coin-change) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/ombuilds/NeetCode-250/tree/master/0141-linked-list-cycle) |
 | [0189-rotate-array](https://github.com/ombuilds/NeetCode-250/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ombuilds/NeetCode-250/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/ombuilds/NeetCode-250/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/ombuilds/NeetCode-250/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/ombuilds/NeetCode-250/tree/master/0455-assign-cookies) |
@@ -146,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0074-search-a-2d-matrix) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/ombuilds/NeetCode-250/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0300-longest-increasing-subsequence) |
 | [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
 | [0875-koko-eating-bananas](https://github.com/ombuilds/NeetCode-250/tree/master/0875-koko-eating-bananas) |
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ombuilds/NeetCode-250/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/ombuilds/NeetCode-250/tree/master/0287-find-the-duplicate-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -326,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/ombuilds/NeetCode-250/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/ombuilds/NeetCode-250/tree/master/0287-find-the-duplicate-number) |
 ## Simulation
 |  |
 | ------- |
@@ -496,4 +501,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ombuilds/NeetCode-250/tree/master/0239-sliding-window-maximum) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/ombuilds/NeetCode-250/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
