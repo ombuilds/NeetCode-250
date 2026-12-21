@@ -15,11 +15,12 @@
  */
 class Solution {
     public List<Integer> rightSideView(TreeNode root) {
-        if(root==null){
-            return new ArrayList<>();
-        }
+        
         Queue<TreeNode> q=new LinkedList<>();
         List<Integer> list=new ArrayList<>();
+        if(root==null){
+            return list;
+        }
         q.offer(root);
 
         while(!q.isEmpty()){
