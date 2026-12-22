@@ -560,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ombuilds/NeetCode-250/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0572-subtree-of-another-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0700-search-in-a-binary-search-tree) |
 | [0814-binary-tree-pruning](https://github.com/ombuilds/NeetCode-250/tree/master/0814-binary-tree-pruning) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/ombuilds/NeetCode-250/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Binary Tree
@@ -579,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ombuilds/NeetCode-250/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0572-subtree-of-another-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0700-search-in-a-binary-search-tree) |
 | [0814-binary-tree-pruning](https://github.com/ombuilds/NeetCode-250/tree/master/0814-binary-tree-pruning) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/ombuilds/NeetCode-250/tree/master/1325-delete-leaves-with-a-given-value) |
 ## DP on Trees
@@ -597,4 +599,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ombuilds/NeetCode-250/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
