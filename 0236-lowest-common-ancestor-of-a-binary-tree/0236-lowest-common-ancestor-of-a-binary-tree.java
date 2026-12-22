@@ -23,11 +23,7 @@ class Solution {
             return root;
         }
 
-        if(leftN!=null){
-            return leftN;
-        }
-
-        return rightN;
+        return leftN==null? rightN:leftN;
         
     }
 }
