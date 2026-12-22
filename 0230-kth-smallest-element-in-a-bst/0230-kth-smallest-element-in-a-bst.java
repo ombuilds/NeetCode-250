@@ -14,19 +14,25 @@
  * }
  */
 class Solution {
-    ArrayList<Integer> list=new ArrayList<>();
-    public int kthSmallest(TreeNode root, int k) {
-        inOrder(root);
-        return list.get(k-1);
-    }
-    public ArrayList<Integer> inOrder(TreeNode root){
-        if(root==null){
-            return list;
-        }
-        inOrder(root.left);
-        list.add(root.val);
-        inOrder(root.right);
+    private int count = 0;
+    private int ans = -1;
 
-        return list;
+    public int kthSmallest(TreeNode root, int k) {
+        inOrder(root, k);
+        return ans;
+    }
+
+    private void inOrder(TreeNode root, int k) {
+        if (root == null || count >= k) return;
+
+        inOrder(root.left, k);
+
+        count++;
+        if (count == k) {
+            ans = root.val;
+            return;
+        }
+
+        inOrder(root.right, k);
     }
 }
