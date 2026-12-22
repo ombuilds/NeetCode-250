@@ -18,25 +18,12 @@ class Solution {
         if(root==null){
             return new TreeNode(val,null,null);
         }
-        addNode(root,val);
 
-        return root;
-    }
-
-    public void addNode(TreeNode root,int val){
-        
-        if(val>root.val){
-            if(root.right==null){
-                root.right=new TreeNode(val,null,null);
-            }else{
-                addNode(root.right,val);
-            }
+        if(val<root.val){
+            root.left=insertIntoBST(root.left,val);
         }else{
-            if(root.left==null){
-                root.left=new TreeNode(val,null,null);
-            }else{
-                addNode(root.left,val);
-            }
+            root.right=insertIntoBST(root.right,val);
         }
+        return root;
     }
 }
