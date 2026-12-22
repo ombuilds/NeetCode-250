@@ -14,25 +14,26 @@
  * }
  */
 class Solution {
-    private int count = 0;
-    private int ans = -1;
-
+    private int count=0;
+    private int ans=-1;
     public int kthSmallest(TreeNode root, int k) {
-        inOrder(root, k);
+        inOrder(root,k);
         return ans;
     }
 
-    private void inOrder(TreeNode root, int k) {
-        if (root == null || count >= k) return;
-
-        inOrder(root.left, k);
-
-        count++;
-        if (count == k) {
-            ans = root.val;
+    public void inOrder(TreeNode root,int k){
+        if(root==null || count>=k){
             return;
         }
 
-        inOrder(root.right, k);
+        inOrder(root.left,k);
+
+        count++;
+        if(count==k){
+            ans=root.val;
+            return;
+        }
+
+        inOrder(root.right,k);
     }
 }
