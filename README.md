@@ -405,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/ombuilds/NeetCode-250/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0572-subtree-of-another-tree) |
+| [0814-binary-tree-pruning](https://github.com/ombuilds/NeetCode-250/tree/master/0814-binary-tree-pruning) |
 | [1202-smallest-string-with-swaps](https://github.com/ombuilds/NeetCode-250/tree/master/1202-smallest-string-with-swaps) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/ombuilds/NeetCode-250/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Union-Find
@@ -557,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0572-subtree-of-another-tree) |
+| [0814-binary-tree-pruning](https://github.com/ombuilds/NeetCode-250/tree/master/0814-binary-tree-pruning) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/ombuilds/NeetCode-250/tree/master/1325-delete-leaves-with-a-given-value) |
 ## Binary Tree
 |  |
@@ -574,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0572-subtree-of-another-tree) |
+| [0814-binary-tree-pruning](https://github.com/ombuilds/NeetCode-250/tree/master/0814-binary-tree-pruning) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/ombuilds/NeetCode-250/tree/master/1325-delete-leaves-with-a-given-value) |
 ## DP on Trees
 |  |
