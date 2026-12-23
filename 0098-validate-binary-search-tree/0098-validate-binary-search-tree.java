@@ -14,26 +14,19 @@
  * }
  */
 class Solution {
-    ArrayList<Integer> list=new ArrayList<>();
     public boolean isValidBST(TreeNode root) {
-        inOrder(root);
-        int n=list.size();
-        for(int i=1;i<n;i++){
-            if(list.get(i-1)>=list.get(i)){
-                return false;
-            }
-        }
-        return true;
+        return helper(root,Long.MIN_VALUE,Long.MAX_VALUE);
     }
 
-    public void inOrder(TreeNode root){
+    private boolean helper(TreeNode root,long minVal,long maxVal){
         if(root==null){
-            return;
+            return true;
         }
-        inOrder(root.left);
-        list.add(root.val);
-        inOrder(root.right);
 
-        
+        if(root.val>=maxVal || root.val<=minVal){
+            return false;
+        }
+
+        return helper(root.left,minVal,root.val) && helper(root.right, root.val,maxVal);
     }
 }
