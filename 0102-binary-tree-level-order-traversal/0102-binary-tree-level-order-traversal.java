@@ -15,31 +15,34 @@
  */
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
-        List<List<Integer>> res=new ArrayList<>();
+        List<List<Integer>> ans=new ArrayList<>();
         Queue<TreeNode> q=new LinkedList<>();
         if(root==null){
-            return res;
+            return ans;
         }
         q.add(root);
 
         while(!q.isEmpty()){
             int size=q.size();
-            List<Integer> level=new ArrayList<>();
+            TreeNode curr=null;
+            List<Integer> temp=new ArrayList<>();
             for(int i=0;i<size;i++){
-                TreeNode curr=q.poll();
-                level.add(curr.val);
+                curr=q.poll();
+                temp.add(curr.val);
 
                 if(curr.left!=null){
                     q.add(curr.left);
                 }
-
                 if(curr.right!=null){
                     q.add(curr.right);
                 }
-            }
-            res.add(level);
-        }
 
-        return res;
+            }
+            
+            
+            ans.add(temp);
+            
+        }
+        return ans;
     }
 }
