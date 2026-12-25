@@ -261,6 +261,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/ombuilds/NeetCode-250/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/ombuilds/NeetCode-250/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/ombuilds/NeetCode-250/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/ombuilds/NeetCode-250/tree/master/0368-largest-divisible-subset) |
 | [0509-fibonacci-number](https://github.com/ombuilds/NeetCode-250/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/ombuilds/NeetCode-250/tree/master/0877-stone-game) |
@@ -661,4 +662,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ombuilds/NeetCode-250/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
