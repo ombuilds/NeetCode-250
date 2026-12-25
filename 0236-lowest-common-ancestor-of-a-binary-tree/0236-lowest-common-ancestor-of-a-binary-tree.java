@@ -12,6 +12,7 @@ class Solution {
         if(root==null){
             return null;
         }
+
         if(root==p || root==q){
             return root;
         }
@@ -23,7 +24,8 @@ class Solution {
             return root;
         }
 
-        return leftN==null? rightN:leftN;
+        return (leftN==null)?rightN:leftN;
         
+
     }
 }
