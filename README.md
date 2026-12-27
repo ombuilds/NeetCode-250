@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/ombuilds/NeetCode-250/tree/master/1201-ugly-number-iii) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ombuilds/NeetCode-250/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [3360-stone-removal-game](https://github.com/ombuilds/NeetCode-250/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/ombuilds/NeetCode-250/tree/master/3894-traffic-signal-color) |
 ## Memoization
 |  |
 | ------- |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ombuilds/NeetCode-250/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ombuilds/NeetCode-250/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ombuilds/NeetCode-250/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ombuilds/NeetCode-250/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -366,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/ombuilds/NeetCode-250/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ombuilds/NeetCode-250/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/ombuilds/NeetCode-250/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/ombuilds/NeetCode-250/tree/master/3894-traffic-signal-color) |
 ## Breadth-First Search
 |  |
 | ------- |
