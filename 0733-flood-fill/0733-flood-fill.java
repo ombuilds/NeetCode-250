@@ -2,6 +2,9 @@ class Solution {
     public int[][] floodFill(int[][] image, int sr, int sc, int color) {
         boolean[][] visited=new boolean[image.length][image[0].length];
         int curr=image[sr][sc];
+        if(curr==color){
+            return image;
+        }
         dfs(image,sr,sc,color,visited,curr);
 
         return image;
@@ -11,17 +14,14 @@ class Solution {
         int rows=image.length;
         int cols=image[0].length;
 
-        if(r<0 || r>=rows || c<0 || c>=cols || image[r][c]==color || visited[r][c]){
+        if(r<0 || r>=rows || c<0 || c>=cols || image[r][c]!=curr || visited[r][c]){
             return;
         }
 
         
+        image[r][c]=color;
         visited[r][c]=true;
-        if(image[r][c]==curr){
-            image[r][c]=color;
-        }else{
-            return;
-        }
+        
 
         int dirs[][]={{-1,0},{1,0},{0,-1},{0,1}};
         for(int[] d:dirs){
