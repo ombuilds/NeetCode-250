@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/ombuilds/NeetCode-250/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/ombuilds/NeetCode-250/tree/master/0605-can-place-flowers) |
 | [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
+| [0695-max-area-of-island](https://github.com/ombuilds/NeetCode-250/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ombuilds/NeetCode-250/tree/master/0733-flood-fill) |
 | [0740-delete-and-earn](https://github.com/ombuilds/NeetCode-250/tree/master/0740-delete-and-earn) |
 | [0746-min-cost-climbing-stairs](https://github.com/ombuilds/NeetCode-250/tree/master/0746-min-cost-climbing-stairs) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/ombuilds/NeetCode-250/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/ombuilds/NeetCode-250/tree/master/0221-maximal-square) |
+| [0695-max-area-of-island](https://github.com/ombuilds/NeetCode-250/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ombuilds/NeetCode-250/tree/master/0733-flood-fill) |
 | [0931-minimum-falling-path-sum](https://github.com/ombuilds/NeetCode-250/tree/master/0931-minimum-falling-path-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/ombuilds/NeetCode-250/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -389,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/ombuilds/NeetCode-250/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ombuilds/NeetCode-250/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0695-max-area-of-island](https://github.com/ombuilds/NeetCode-250/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ombuilds/NeetCode-250/tree/master/0733-flood-fill) |
 | [1202-smallest-string-with-swaps](https://github.com/ombuilds/NeetCode-250/tree/master/1202-smallest-string-with-swaps) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -438,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ombuilds/NeetCode-250/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0695-max-area-of-island](https://github.com/ombuilds/NeetCode-250/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ombuilds/NeetCode-250/tree/master/0733-flood-fill) |
 | [0814-binary-tree-pruning](https://github.com/ombuilds/NeetCode-250/tree/master/0814-binary-tree-pruning) |
 | [1202-smallest-string-with-swaps](https://github.com/ombuilds/NeetCode-250/tree/master/1202-smallest-string-with-swaps) |
@@ -448,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/ombuilds/NeetCode-250/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/ombuilds/NeetCode-250/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/ombuilds/NeetCode-250/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/ombuilds/NeetCode-250/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/ombuilds/NeetCode-250/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
