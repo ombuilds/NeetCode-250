@@ -9,13 +9,13 @@ class Solution {
         
 
         Queue<int[]> q=new ArrayDeque<>();
-        boolean[][] visited=new boolean[rows][cols];
+        
 
         int startR=0;
         int startC=0;
         
         q.add(new int[]{startR,startC});
-        visited[startR][startC]=true;
+        
         int steps=1;
 
         int[][] dirs={{-1,0},{1,0},{0,-1},{0,1},{-1,-1},{-1,1},{1,-1},{1,1}};
@@ -36,8 +36,8 @@ class Solution {
                     int nr=r+d[0];
                     int nc=c+d[1];
 
-                    if(nr>=0 && nr<rows && nc>=0 && nc<cols && grid[nr][nc]==0 && !visited[nr][nc]){
-                        visited[nr][nc]=true;
+                    if(nr>=0 && nr<rows && nc>=0 && nc<cols && grid[nr][nc]==0){
+                        grid[nr][nc]=1;
                         q.offer(new int[]{nr,nc});
                     }
                 }
