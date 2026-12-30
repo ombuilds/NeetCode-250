@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/ombuilds/NeetCode-250/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1710-maximum-units-on-a-truck](https://github.com/ombuilds/NeetCode-250/tree/master/1710-maximum-units-on-a-truck) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ombuilds/NeetCode-250/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ombuilds/NeetCode-250/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ombuilds/NeetCode-250/tree/master/3364-minimum-positive-sum-subarray) |
 | [3842-toggle-light-bulbs](https://github.com/ombuilds/NeetCode-250/tree/master/3842-toggle-light-bulbs) |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ombuilds/NeetCode-250/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/ombuilds/NeetCode-250/tree/master/1357-apply-discount-every-n-orders) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/ombuilds/NeetCode-250/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/ombuilds/NeetCode-250/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/ombuilds/NeetCode-250/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/ombuilds/NeetCode-250/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ombuilds/NeetCode-250/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ombuilds/NeetCode-250/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ombuilds/NeetCode-250/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ombuilds/NeetCode-250/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -543,6 +546,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/ombuilds/NeetCode-250/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0347-top-k-frequent-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
