@@ -15,6 +15,7 @@ class Solution {
         int startC=0;
         
         q.add(new int[]{startR,startC});
+        grid[startR][startC]=1;
         
         int steps=1;
 
