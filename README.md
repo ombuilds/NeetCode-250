@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/ombuilds/NeetCode-250/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/ombuilds/NeetCode-250/tree/master/0463-island-perimeter) |
 | [0518-coin-change-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/ombuilds/NeetCode-250/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/ombuilds/NeetCode-250/tree/master/0605-can-place-flowers) |
 | [0658-find-k-closest-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0658-find-k-closest-elements) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/ombuilds/NeetCode-250/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/ombuilds/NeetCode-250/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0518-coin-change-ii) |
+| [0542-01-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0542-01-matrix) |
 | [0583-delete-operation-for-two-strings](https://github.com/ombuilds/NeetCode-250/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/ombuilds/NeetCode-250/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/ombuilds/NeetCode-250/tree/master/0678-valid-parenthesis-string) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/ombuilds/NeetCode-250/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/ombuilds/NeetCode-250/tree/master/0221-maximal-square) |
 | [0463-island-perimeter](https://github.com/ombuilds/NeetCode-250/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/ombuilds/NeetCode-250/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/ombuilds/NeetCode-250/tree/master/0733-flood-fill) |
 | [0931-minimum-falling-path-sum](https://github.com/ombuilds/NeetCode-250/tree/master/0931-minimum-falling-path-sum) |
@@ -401,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/ombuilds/NeetCode-250/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/ombuilds/NeetCode-250/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/ombuilds/NeetCode-250/tree/master/0463-island-perimeter) |
+| [0542-01-matrix](https://github.com/ombuilds/NeetCode-250/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/ombuilds/NeetCode-250/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ombuilds/NeetCode-250/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ombuilds/NeetCode-250/tree/master/0653-two-sum-iv-input-is-a-bst) |
