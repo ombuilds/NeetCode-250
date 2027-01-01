@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/ombuilds/NeetCode-250/tree/master/0217-contains-duplicate) |
 | [0221-maximal-square](https://github.com/ombuilds/NeetCode-250/tree/master/0221-maximal-square) |
+| [0229-majority-element-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/ombuilds/NeetCode-250/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/ombuilds/NeetCode-250/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/ombuilds/NeetCode-250/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/ombuilds/NeetCode-250/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/ombuilds/NeetCode-250/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/ombuilds/NeetCode-250/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/ombuilds/NeetCode-250/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/ombuilds/NeetCode-250/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0347-top-k-frequent-elements) |
 | [0368-largest-divisible-subset](https://github.com/ombuilds/NeetCode-250/tree/master/0368-largest-divisible-subset) |
@@ -556,12 +559,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ombuilds/NeetCode-250/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/ombuilds/NeetCode-250/tree/master/0347-top-k-frequent-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ombuilds/NeetCode-250/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/ombuilds/NeetCode-250/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/ombuilds/NeetCode-250/tree/master/0229-majority-element-ii) |
 ## Monotonic Stack
 |  |
 | ------- |
